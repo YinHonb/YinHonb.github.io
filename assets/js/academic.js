@@ -6,6 +6,7 @@
   if (!list || !controls) return;
   const papers = Array.from(list.children).filter(item => item.tagName === "LI");
   const input = controls.querySelector('input[type="search"]');
+  const rank = controls.querySelector('select[name="rank"]');
   const filters = controls.querySelector(".publication-filters");
   const counter = section.querySelector(".publication-count");
   const emptyState = section.querySelector(".publication-empty");
@@ -16,6 +17,23 @@
     const matches = [...text.matchAll(/,\s*((?:19|20)\d{2})\./g)];
     paper.dataset.year = matches.length ? matches[matches.length - 1][1] : "";
     paper.dataset.search = text.toLocaleLowerCase();
+  }
+
+  function rankPapers() {
+    const key = rank.value;
+    // A, Q1 and 一区 are the highest ranks. Keep unclassified papers last.
+    const sorted = papers.slice().sort((left, right) => {
+      if (key !== "year") {
+        const a = left.dataset[key];
+        const b = right.dataset[key];
+        if (a && !b) return -1;
+        if (!a && b) return 1;
+        if (a && b && a !== b) return a.localeCompare(b);
+      }
+      return Number(right.dataset.year) - Number(left.dataset.year);
+    });
+    list.append(...sorted);
+    applyFilters();
   }
 
   const years = [...new Set(papers.map(paper => paper.dataset.year).filter(Boolean))]
@@ -49,10 +67,25 @@
     counter.textContent = visible === papers.length
       ? papers.length + " publications · " + years[years.length - 1] + "–" + years[0]
       : visible + " of " + papers.length + " publications";
+    if (rank && rank.value !== "year") {
+      counter.textContent += " · " + rank.selectedOptions[0].text + " · Highest first";
+    }
     emptyState.hidden = visible > 0;
   }
 
   input.addEventListener("input", applyFilters);
+  if (rank) rank.addEventListener("change", rankPapers);
+  // A news link may point to a citation hidden by the current search or year.
+  document.querySelectorAll(".news-list a[href^='#']").forEach(link => {
+    link.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const target = document.getElementById(link.hash.slice(1));
+      if (target && target.hidden) {
+        input.value = "";
+        filters.querySelector('[data-year="all"]').click();
+      }
+    });
+  });
   input.addEventListener("keydown", event => {
     if (event.key === "Escape") {
       input.value = "";
@@ -61,7 +94,8 @@
   });
   controls.hidden = false;
   counter.hidden = false;
-  applyFilters();
+  if (rank) rankPapers();
+  else applyFilters();
 
   const navigation = [...document.querySelectorAll(".site-nav a")];
   const targets = navigation.map(link => ({

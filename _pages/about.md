@@ -3,7 +3,7 @@ layout: academic
 permalink: /
 title: "Hongbo Yin"
 description: "Hongbo Yin is a Ph.D. candidate at UESTC, working on federated learning, collective intelligence, blockchain, and vehicular edge computing."
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-27
 author_profile: false
 redirect_from:
   - /about/
@@ -48,6 +48,19 @@ I received my M.S. degree from the School of Communication and Information Engin
 
 </section>
 
+<section class="content-section news-section" id="-News" aria-labelledby="news-title">
+<div class="section-heading">
+<div><p class="section-kicker">LATEST ACCEPTANCES</p><h2 id="news-title">News<span class="heading-period">.</span></h2></div>
+</div>
+<ul class="news-list">
+<li><strong>AAAI 2027</strong><span>Two papers accepted! Our work on <a href="#gui-grounding">continual GUI grounding</a> was selected for an <b>oral presentation</b> and <a href="#eviflow">EviFlow</a> for a <b>poster</b>.</span></li>
+<li><strong>IEEE TDSC</strong><span>Our paper on <a href="#bytecode">detecting vulnerabilities in deployed smart contracts</a> was accepted for publication.</span></li>
+<li><strong>EMNLP 2026</strong><span><a href="#fedling">FedLing</a>, our work on fair multilingual LLM adaptation, was accepted to Findings of EMNLP.</span></li>
+<li><strong>GLOBECOM 2026</strong><span>Both <a href="#fedtac">FedTAC</a> and our paper on <a href="#dag-offloading">multi-agent task offloading</a> were selected for oral presentations.</span></li>
+<li><strong>ICML 2026</strong><span><a href="#collaboration-geometry">Controlled Collaboration Geometry for Personalized Federated Learning</a> was accepted as a poster.</span></li>
+</ul>
+</section>
+
 <section class="content-section publications-section" id="-Publications" aria-labelledby="publications-title" markdown="1">
 
 <div class="section-heading">
@@ -57,45 +70,59 @@ I received my M.S. degree from the School of Communication and Information Engin
 
 <div class="publication-tools" hidden>
 <div class="publication-filters" aria-label="Filter publications by year"></div>
-<label class="publication-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">Search publications by title, author, or venue</span><input type="search" placeholder="Search publications" autocomplete="off"></label>
+<div class="publication-actions">
+<label class="publication-rank">Rank by
+<select name="rank" aria-label="Rank by">
+<option value="year">Year</option>
+<option value="ccf">CCF</option>
+<option value="jcr">JCR</option>
+<option value="cas" lang="zh-CN">中科院分区</option>
+</select>
+</label>
+<label class="publication-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">Search publications by title, author, venue, or rank</span><input type="search" placeholder="Search publications" autocomplete="off"></label>
+</div>
 </div>
 <p class="publication-count" aria-live="polite" hidden></p>
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 四区">SCI四区</span> Shuai Wang, Sai Wu, **Hongbo Yin**, Yutong Zhao, Ke Zhang “Collaborative 3D Continuous Trajectory Optimization Method for Multi-UAV Post-Disaster Emergency Exploration”, **Journal of Circuits, Systems and Computers**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://doi.org/10.1142/S0218126626440081)
+- {: #gui-grounding data-ccf="A"} <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> Xiaorui Luo, **Hongbo Yin**, Yinming Shen, Kaiyi Hu, Yin Zhang, Yan Zhang “Localization Geometry Alignment for Continual GUI Grounding under Constrained Screenshot Retention”, **AAAI Conference on Artificial Intelligence (AAAI)**, 2027. <span class="paper-note paper-note--presentation">(Oral)</span>
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 四区">SCI四区</span> Jichun Wu, **Hongbo Yin**, Gaoxiang Wu, Hu Wan “SPO-YOLO: Lightweight Small-Object Detection for UAV Aerial Imagery with Federated Learning”, **Journal of Circuits, Systems and Computers**, 2026. <span class="paper-note">(Accepted; Co-first author)</span> [[paper]](https://doi.org/10.1142/S0218126626440135)
+- {: #eviflow data-ccf="A"} <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> Yinming Shen, **Hongbo Yin**, Shuai Wang, Xiaorui Luo, Yan Zhang, Yin Zhang “EviFlow: Evidence-Flow Graph Transitions for Reliable LLM Multi-Agent Reasoning”, **AAAI Conference on Artificial Intelligence (AAAI)**, 2027. <span class="paper-note paper-note--presentation">(Poster)</span>
 
-- <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> **Hongbo Yin**, Jichun Wu, Shuai Wang, Kim Dongkyun, Yin Zhang “FIFOFL: A FIFO Queue-Driven Asynchronous Federated Learning Approach for Real-Time Vehicle Object Detection”, **BlockSys**, 2026. <span class="paper-note">(Accepted)</span>
+- {: data-cas="4" data-jcr="4"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 四区">SCI四区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2026 JCR release">JCR Q4</span> Shuai Wang, Sai Wu, **Hongbo Yin**, Yutong Zhao, Ke Zhang “Collaborative 3D Continuous Trajectory Optimization Method for Multi-UAV Post-Disaster Emergency Exploration”, **Journal of Circuits, Systems and Computers**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://doi.org/10.1142/S0218126626440081)
 
-- <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> **Hongbo Yin**, Jichun Wu, Zhou Yang, Chi Jiang, Yin Zhang, Yan Zhang “Controlled Collaboration Geometry for Personalized Federated Learning”, **International Conference on Machine Learning (ICML)**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://icml.cc/virtual/2026/poster/61399)
+- {: data-cas="4" data-jcr="4"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 四区">SCI四区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2026 JCR release">JCR Q4</span> Jichun Wu, **Hongbo Yin**, Gaoxiang Wu, Hu Wan “SPO-YOLO: Lightweight Small-Object Detection for UAV Aerial Imagery with Federated Learning”, **Journal of Circuits, Systems and Computers**, 2026. <span class="paper-note">(Accepted; Co-first author)</span> [[paper]](https://doi.org/10.1142/S0218126626440135)
 
-- <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> **Hongbo Yin**, Jinglin Wang, Chi Jiang, Ming Tao, Yin Zhang, Yan Zhang “FedTAC: Efficient Task Adaptive Collaboration for Personalized Federated Continual Learning in Edge Networks”, **IEEE GLOBECOM**, 2026. <span class="paper-note">(Accepted)</span>
+- {: data-ccf="C"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> **Hongbo Yin**, Jichun Wu, Shuai Wang, Kim Dongkyun, Yin Zhang “FIFOFL: A FIFO Queue-Driven Asynchronous Federated Learning Approach for Real-Time Vehicle Object Detection”, **BlockSys**, 2026. <span class="paper-note">(Accepted)</span>
 
-- <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> Chi Jiang, Tao Qiu, **Hongbo Yin**, Tianqing Zhu, Yin Zhang, Yan Zhang “Multi-Agent DAG Task Offloading in Vehicular Edge Networks with Topology and Resource Awareness”, **IEEE GLOBECOM**, 2026. <span class="paper-note">(Accepted)</span>
+- {: #collaboration-geometry data-ccf="A"} <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> **Hongbo Yin**, Jichun Wu, Zhou Yang, Chi Jiang, Yin Zhang, Yan Zhang “Controlled Collaboration Geometry for Personalized Federated Learning”, **International Conference on Machine Learning (ICML)**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://icml.cc/virtual/2026/poster/61399)
 
-- <span class="publication-badge publication-badge--ccf-b" title="CCF B 类">CCF-B</span> Xiaorui Luo, **Hongbo Yin**, Ziyu Chen, Yin Zhang “FedLing: Linguistic-Structure-Aware Federated Learning for Fair Multilingual LLM Adaptation”, **Findings of the Association for Computational Linguistics: EMNLP**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://aclanthology.org/2026.findings-emnlp.440/)
+- {: #fedtac data-ccf="C"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> **Hongbo Yin**, Jinglin Wang, Chi Jiang, Ming Tao, Yin Zhang, Yan Zhang “FedTAC: Efficient Task Adaptive Collaboration for Personalized Federated Continual Learning in Edge Networks”, **IEEE GLOBECOM**, 2026. <span class="paper-note">(Accepted)</span>
 
-- <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> Chi Jiang, **Hongbo Yin**, Shuai Wang, Tianqing Zhu, Ming Tao, Yin Zhang, Yan Zhang “Multi-Modal and Multi-Scale Vulnerability Detection for Deployed Smart Contract Bytecode”, **IEEE Transactions on Dependable and Secure Computing**, 2026. <span class="paper-note">(Accepted)</span>
+- {: #dag-offloading data-ccf="C"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> Chi Jiang, Tao Qiu, **Hongbo Yin**, Tianqing Zhu, Yin Zhang, Yan Zhang “Multi-Agent DAG Task Offloading in Vehicular Edge Networks with Topology and Resource Awareness”, **IEEE GLOBECOM**, 2026. <span class="paper-note">(Accepted)</span>
+
+- {: #fedling data-ccf="B"} <span class="publication-badge publication-badge--ccf-b" title="CCF B 类">CCF-B</span> Xiaorui Luo, **Hongbo Yin**, Ziyu Chen, Yin Zhang “FedLing: Linguistic-Structure-Aware Federated Learning for Fair Multilingual LLM Adaptation”, **Findings of the Association for Computational Linguistics: EMNLP**, 2026. <span class="paper-note">(Accepted)</span> [[paper]](https://aclanthology.org/2026.findings-emnlp.440/)
+
+- {: #bytecode data-ccf="A" data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> <span class="publication-badge publication-badge--sci" title="中科院大类分区">SCI二区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2026 JCR release">JCR Q1</span> Chi Jiang, **Hongbo Yin**, Shuai Wang, Tianqing Zhu, Ming Tao, Yin Zhang, Yan Zhang “Multi-Modal and Multi-Scale Vulnerability Detection for Deployed Smart Contract Bytecode”, **IEEE Transactions on Dependable and Secure Computing**, 2026. <span class="paper-note">(Accepted)</span>
+
+- {: data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区 TOP">SCI二区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2025 JCR release">JCR Q1</span> **Hongbo Yin**, Xiaoge Huang, Chengchao Liang, Bin Cao, Mu Zhou “Secure and Efficient Data Sharing for Internet of Vehicles: A Hierarchical Blockchain Enabled Asynchronous Federated Learning Approach”, **IEEE Transactions on Vehicular Technology**, 2025. [[paper]](https://ieeexplore.ieee.org/document/11015654)
 
 - 王帅, **尹宏博**, 江池, 张科, 张引 “车联网中联邦学习模型低时延传输迁移方法研究”, **物联网学报**, 2025. [[paper]](https://www.wlwxb.com.cn/zh/article/doi/10.11959/j.issn.2096-3750.2026.00525/)
 
-- <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> Binglei Yue, **Hongbo Yin**, Ke Zhang, Yin Zhang, Yan Zhang “ParaDepth: Distributed Multi-View 3D Reconstruction for Fire Scene”, **GPC**, 2025.
+- {: data-ccf="C"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> Binglei Yue, **Hongbo Yin**, Ke Zhang, Yin Zhang, Yan Zhang “ParaDepth: Distributed Multi-View 3D Reconstruction for Fire Scene”, **GPC**, 2025.
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 三区">SCI三区</span> Xiaoge Huang, **Hongbo Yin**, Yongsheng Wang, Qianbin Chen, Jie Zhang “Joint Optimization of Energy Consumption and Network Latency in Blockchain-enabled Fog Computing Networks”, **China Communications**, 2024. [[paper]](https://ieeexplore.ieee.org/abstract/document/10507212)
+- {: data-cas="3" data-jcr="2"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 三区">SCI三区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2024 JCR release">JCR Q2</span> Xiaoge Huang, **Hongbo Yin**, Yongsheng Wang, Qianbin Chen, Jie Zhang “Joint Optimization of Energy Consumption and Network Latency in Blockchain-enabled Fog Computing Networks”, **China Communications**, 2024. [[paper]](https://ieeexplore.ieee.org/abstract/document/10507212)
 
-- <span class="publication-badge publication-badge--ccf-c" title="CCF C 类：IEEE Internet of Things Journal">CCF-C</span> Hanwen Zhang, Supeng Leng, **Hongbo Yin**, Shui Yu “Intelligent Consensus Enhanced Spectrum Sharing in Heterogeneous Wireless Networks”, **IEEE Internet of Things Journal**, 2024. [[paper]](https://ieeexplore.ieee.org/document/10584475)
+- {: data-ccf="C" data-cas="1" data-jcr="1"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类：IEEE Internet of Things Journal">CCF-C</span> <span class="publication-badge publication-badge--sci" title="中科院大类分区">SCI一区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2024 JCR release">JCR Q1</span> Hanwen Zhang, Supeng Leng, **Hongbo Yin**, Shui Yu “Intelligent Consensus Enhanced Spectrum Sharing in Heterogeneous Wireless Networks”, **IEEE Internet of Things Journal**, 2024. [[paper]](https://ieeexplore.ieee.org/document/10584475)
 
 - Zixu Zhang, **Hongbo Yin**, Ying Wang, Guangsheng Yu, Xu Wang, Wei Ni, Ren Ping Liu “Enabling Efficient Cross-Shard Smart Contract Calling via Overlapping”, **ProvSec**, 2024. [[paper]](https://link.springer.com/chapter/10.1007/978-981-96-0957-4_9)
 
 - **尹宏博**, 王帅, 张科, 张引 “车辆算力网络中异步鲁棒联邦学习方法研究”, **物联网学报**, 2024. [[paper]](https://www.wlwxb.com.cn/zh/article/doi/10.11959/j.issn.2096-3750.2024.00452/)
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区 TOP">SCI二区TOP</span> **Hongbo Yin**, Xiaoge Huang, Chengchao Liang, Bin Cao, Mu Zhou “Secure and Efficient Data Sharing for Internet of Vehicles: A Hierarchical Blockchain Enabled Asynchronous Federated Learning Approach”, **IEEE Transactions on Vehicular Technology**, 2024. [[paper]](https://ieeexplore.ieee.org/document/11015654)
+- {: data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区">SCI二区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2023 JCR release">JCR Q1</span> Xiaoge Huang, **Hongbo Yin**, Qianbin Chen, Yu Zeng, Jianfeng Yao “DAG-based swarm learning: a secure asynchronous learning framework for Internet of Vehicles”, **Digital Communications and Networks**, 2023. [[paper]](https://www.sciencedirect.com/science/article/pii/S2352864823001578)
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区">SCI二区</span> Xiaoge Huang, **Hongbo Yin**, Qianbin Chen, Yu Zeng, Jianfeng Yao “DAG-based swarm learning: a secure asynchronous learning framework for Internet of Vehicles”, **Digital Communications and Networks**, 2023. [[paper]](https://www.sciencedirect.com/science/article/pii/S2352864823001578)
+- {: data-cas="3" data-jcr="2"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 三区">SCI三区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2023 JCR release">JCR Q2</span> **Hongbo Yin**, Xiaoge Huang, Yuhang Wu, Chengchao Liang, Qianbin Chen “Multi-Region Asynchronous Swarm Learning for Data Sharing in Large-Scale Internet of Vehicles”, **IEEE Communications Letters**, 2023. [[paper]](https://ieeexplore.ieee.org/document/10247620)
 
-- <span class="publication-badge publication-badge--sci" title="中科院 SCI 三区">SCI三区</span> **Hongbo Yin**, Xiaoge Huang, Yuhang Wu, Chengchao Liang, Qianbin Chen “Multi-Region Asynchronous Swarm Learning for Data Sharing in Large-Scale Internet of Vehicles”, **IEEE Communications Letters**, 2023. [[paper]](https://ieeexplore.ieee.org/document/10247620)
-
-- 黄晓舸, 吴雨航, **尹宏博**, 梁承超, 陈前斌 “车联网中基于有向无环图区块链的个性化联邦互蒸馏学习方法”, **电子与信息学报**, 2023. [[paper]](https://jeit.ac.cn/cn/article/doi/10.11999/JEIT230976)
+- {: data-cas="3" data-jcr="4"} <span class="publication-badge publication-badge--sci" title="中科院大类分区">中科院三区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2024 JCR release">JCR Q4</span> 黄晓舸, 吴雨航, **尹宏博**, 梁承超, 陈前斌 “车联网中基于有向无环图区块链的个性化联邦互蒸馏学习方法”, **电子与信息学报**, 2023. [[paper]](https://jeit.ac.cn/cn/article/doi/10.11999/JEIT230976)
 
 - Xiaoge Huang, **Hongbo Yin**, Yongsheng Wang, Qianbin Chen, Jie Zhang “Location-Based Reliable Sharding in Blockchain-Enabled Fog Computing Networks”, **Wireless Communications and Signal Processing (WCSP)**, 2022. [[paper]](https://ieeexplore.ieee.org/document/10039136)
 
@@ -123,6 +150,10 @@ I received my M.S. degree from the School of Communication and Information Engin
 
 - IEEE Internet of Things Journal
 - IEEE Network Magazine
+- IEEE Transactions on Industrial Informatics (IEEE TII)
+- CVPR 2027
+- WWW 2027
+- ACM MM 2026
 - AIoTSys 2024
 
 </section>

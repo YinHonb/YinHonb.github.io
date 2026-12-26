@@ -104,6 +104,8 @@ I received my M.S. degree from the School of Communication and Information Engin
 
 - {: #bytecode data-ccf="A" data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--ccf-a" title="CCF A 类">CCF-A</span> <span class="publication-badge publication-badge--sci" title="中科院大类分区">SCI二区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2026 JCR release">JCR Q1</span> Chi Jiang, **Hongbo Yin**, Shuai Wang, Tianqing Zhu, Ming Tao, Yin Zhang, Yan Zhang “Multi-Modal and Multi-Scale Vulnerability Detection for Deployed Smart Contract Bytecode”, **IEEE Transactions on Dependable and Secure Computing**, 2026. <span class="paper-note">(Accepted)</span>
 
+- {: data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区 TOP">SCI二区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2025 JCR release">JCR Q1</span> **Hongbo Yin**, Xiaoge Huang, Chengchao Liang, Bin Cao, Mu Zhou “Secure and Efficient Data Sharing for Internet of Vehicles: A Hierarchical Blockchain Enabled Asynchronous Federated Learning Approach”, **IEEE Transactions on Vehicular Technology**, 2025. [[paper]](https://ieeexplore.ieee.org/document/11015654)
+
 - 王帅, **尹宏博**, 江池, 张科, 张引 “车联网中联邦学习模型低时延传输迁移方法研究”, **物联网学报**, 2025. [[paper]](https://www.wlwxb.com.cn/zh/article/doi/10.11959/j.issn.2096-3750.2026.00525/)
 
 - {: data-ccf="C"} <span class="publication-badge publication-badge--ccf-c" title="CCF C 类">CCF-C</span> Binglei Yue, **Hongbo Yin**, Ke Zhang, Yin Zhang, Yan Zhang “ParaDepth: Distributed Multi-View 3D Reconstruction for Fire Scene”, **GPC**, 2025.
@@ -115,8 +117,6 @@ I received my M.S. degree from the School of Communication and Information Engin
 - Zixu Zhang, **Hongbo Yin**, Ying Wang, Guangsheng Yu, Xu Wang, Wei Ni, Ren Ping Liu “Enabling Efficient Cross-Shard Smart Contract Calling via Overlapping”, **ProvSec**, 2024. [[paper]](https://link.springer.com/chapter/10.1007/978-981-96-0957-4_9)
 
 - **尹宏博**, 王帅, 张科, 张引 “车辆算力网络中异步鲁棒联邦学习方法研究”, **物联网学报**, 2024. [[paper]](https://www.wlwxb.com.cn/zh/article/doi/10.11959/j.issn.2096-3750.2024.00452/)
-
-- {: data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区 TOP">SCI二区TOP</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2024 JCR release">JCR Q1</span> **Hongbo Yin**, Xiaoge Huang, Chengchao Liang, Bin Cao, Mu Zhou “Secure and Efficient Data Sharing for Internet of Vehicles: A Hierarchical Blockchain Enabled Asynchronous Federated Learning Approach”, **IEEE Transactions on Vehicular Technology**, 2024. [[paper]](https://ieeexplore.ieee.org/document/11015654)
 
 - {: data-cas="2" data-jcr="1"} <span class="publication-badge publication-badge--sci" title="中科院 SCI 二区">SCI二区</span> <span class="publication-badge publication-badge--jcr" title="JIF quartile · 2023 JCR release">JCR Q1</span> Xiaoge Huang, **Hongbo Yin**, Qianbin Chen, Yu Zeng, Jianfeng Yao “DAG-based swarm learning: a secure asynchronous learning framework for Internet of Vehicles”, **Digital Communications and Networks**, 2023. [[paper]](https://www.sciencedirect.com/science/article/pii/S2352864823001578)
 

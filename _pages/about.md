@@ -53,11 +53,11 @@ I received my M.S. degree from the School of Communication and Information Engin
 <div><p class="section-kicker">LATEST ACCEPTANCES</p><h2 id="news-title">News<span class="heading-period">.</span></h2></div>
 </div>
 <ul class="news-list">
-<li><strong>AAAI 2027</strong><span>Two papers accepted! Our work on <a href="#gui-grounding">continual GUI grounding</a> was selected for an <b>oral presentation</b> and <a href="#eviflow">EviFlow</a> for a <b>poster</b>.</span></li>
-<li><strong>IEEE TDSC</strong><span>Our paper on <a href="#bytecode">detecting vulnerabilities in deployed smart contracts</a> was accepted for publication.</span></li>
-<li><strong>EMNLP 2026</strong><span><a href="#fedling">FedLing</a>, our work on fair multilingual LLM adaptation, was accepted to Findings of EMNLP.</span></li>
-<li><strong>GLOBECOM 2026</strong><span>Both <a href="#fedtac">FedTAC</a> and our paper on <a href="#dag-offloading">multi-agent task offloading</a> were selected for oral presentations.</span></li>
-<li><strong>ICML 2026</strong><span><a href="#collaboration-geometry">Controlled Collaboration Geometry for Personalized Federated Learning</a> was accepted for a poster presentation at the main conference.</span></li>
+<li><strong><span aria-hidden="true">🎉</span>&ensp;AAAI 2027</strong><span>Two papers accepted! Our work on <a href="#gui-grounding">continual GUI grounding</a> was selected for an <b>oral presentation</b> and <a href="#eviflow">EviFlow</a> for a <b>poster</b>.</span></li>
+<li><strong><span aria-hidden="true">🛡️</span>&ensp;IEEE TDSC</strong><span>Our paper on <a href="#bytecode">detecting vulnerabilities in deployed smart contracts</a> was accepted for publication.</span></li>
+<li><strong><span aria-hidden="true">💬</span>&ensp;EMNLP 2026</strong><span><a href="#fedling">FedLing</a>, our work on fair multilingual LLM adaptation, was accepted to Findings of EMNLP.</span></li>
+<li><strong><span aria-hidden="true">🎤</span>&ensp;GLOBECOM 2026</strong><span>Both <a href="#fedtac">FedTAC</a> and our paper on <a href="#dag-offloading">multi-agent task offloading</a> were selected for oral presentations.</span></li>
+<li><strong><span aria-hidden="true">📌</span>&ensp;ICML 2026</strong><span><a href="#collaboration-geometry">Controlled Collaboration Geometry for Personalized Federated Learning</a> was accepted for a poster presentation at the main conference.</span></li>
 </ul>
 </section>
 
